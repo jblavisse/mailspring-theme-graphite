@@ -2,11 +2,12 @@
 
 A light theme for [Mailspring](https://getmailspring.com) built around a charcoal sidebar, airy three-line message cards and the [Inter](https://rsms.me/inter/) typeface. Every size comes from one measured layout grid.
 
-Pairs with three small plugins, each installable on its own:
+Pairs with four small plugins, each installable on its own:
 
 - **[mailspring-plugin-avatars](https://github.com/jblavisse/mailspring-plugin-avatars)**: sender avatars in the thread list.
 - **[mailspring-plugin-list-header](https://github.com/jblavisse/mailspring-plugin-list-header)**: folder name and a compose button above the list.
 - **[mailspring-plugin-draft-cards](https://github.com/jblavisse/mailspring-plugin-draft-cards)**: the Drafts folder as inbox-style cards.
+- **[mailspring-plugin-zoom](https://github.com/jblavisse/mailspring-plugin-zoom)**: zoom in and out with Ctrl +, Ctrl - and Ctrl + mouse wheel.
 
 ## What changes
 
@@ -57,7 +58,7 @@ Restart Mailspring, then pick **Graphite** in **Change Theme…**
 
 - **View → Reading Pane Vertical**, then drag the list to about 510px wide.
 - On Linux, to keep your desktop's own title bar and window buttons (KDE Plasma, GNOME…): **Preferences → Appearance → Window Controls and Menus → Default Window Controls and Auto-hiding Menubar**, then restart Mailspring. The default, "Custom Window Frame", draws macOS-style buttons in the sidebar instead. The menu stays available from the ☰ button at the right of the toolbar.
-- Install the three companion plugins listed above.
+- Install the companion plugins listed above.
 
 ## Limitations
 
