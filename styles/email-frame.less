@@ -1,7 +1,24 @@
-// Loaded inside each email's iframe: plain-text emails are set in Inter.
+// Loaded inside each email's iframe, after Mailspring's own email-frame.less.
+@email-font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+@email-measure: 640px; // about 70 characters of Inter at 15px
+
+// HTML emails: Mailspring sets unstyled text in its own Nylas-Pro at 14.5px, which reads smaller
+// than the 15px Inter thread list. Text the sender styled inline keeps its own font and size.
+#inbox-html-wrapper {
+  font-family: @email-font;
+  font-size: 15px;
+}
+// Written mail only: designed newsletters (.has-background) keep their own width and rhythm.
+#inbox-html-wrapper:not(.has-background) {
+  line-height: 1.6;
+  max-width: @email-measure;
+}
+
+// Plain-text emails.
 #inbox-plain-wrapper {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
-  font-size: 14.5px;
-  line-height: 1.55;
+  font-family: @email-font;
+  font-size: 15px;
+  line-height: 1.6;
+  max-width: @email-measure;
   white-space: pre-wrap;
 }
