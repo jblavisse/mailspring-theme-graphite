@@ -28,6 +28,7 @@ Spacing scale: 4 · 8 · 12 · 16 · 24 px. Secondary text meets WCAG AA contras
 - Mailspring **1.26** or later. The toolbar rules target the macOS 26 toolbar introduced in 1.26.
 - The **Inter** font, recommended. Without it Graphite falls back to the system font.
   - macOS: `brew install --cask font-inter`
+  - Arch Linux and derivatives: `sudo pacman -S --needed inter-font`
   - Other systems: download from [rsms.me/inter](https://rsms.me/inter/)
 
 ## Install
@@ -55,12 +56,13 @@ Restart Mailspring, then pick **Graphite** in **Change Theme…**
 ## Recommended settings
 
 - **View → Reading Pane Vertical**, then drag the list to about 510px wide.
+- On Linux, to keep your desktop's own title bar and window buttons (KDE Plasma, GNOME…): **Preferences → Appearance → Window Controls and Menus → Default Window Controls and Auto-hiding Menubar**, then restart Mailspring. The default, "Custom Window Frame", draws macOS-style buttons in the sidebar instead. The menu stays available from the ☰ button at the right of the toolbar.
 - Install the three companion plugins listed above.
 
 ## Limitations
 
 - Light only: no dark variant yet, and the accent is a fixed blue that ignores the system accent color.
-- Tuned and tested on macOS. Windows and Linux should work, but the toolbar rules were written for macOS.
+- Tuned on macOS, also tested on Linux (KDE Plasma 6, Wayland). Windows should work, but has not been tested.
 - Some rules use `!important` because Mailspring's macOS toolbar and send-button styles otherwise take precedence. Each one is commented in `styles/graphite.less`.
 - The theme depends on Mailspring's class names; a future Mailspring release may need small adjustments.
 
