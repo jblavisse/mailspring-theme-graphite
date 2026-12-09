@@ -27,6 +27,14 @@ body.is-blurred .sheet-toolbar-container {
 }
 .sheet-toolbar { border-bottom: none; }
 
+// Linux (workspace.less, body.platform-linux block) paints a flat white headerbar with a hairline,
+// and only macOS stretches the column toolbars to the bar's height: the white container showed
+// as a strip under the charcoal sidebar toolbar and the grey reading-pane toolbar.
+body.platform-linux {
+  .sheet-toolbar { border-bottom: none; }
+  .sheet-toolbar-container > [role='toolbar'] { height: 100%; }
+}
+
 // macOS 26 draws every toolbar button and button group as an outlined pill (workspace.less,
 // platform-darwin block) and those rules win over theme rules: !important is required here.
 // Bare 18px icons that only get a fill on hover.
